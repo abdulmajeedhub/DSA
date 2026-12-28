@@ -1,16 +1,13 @@
 class Solution:
     def firstUniqChar(self, s: str) -> int:
-        freq = {}
+        dic={}
+        seen=set()
+        for ind,let in enumerate(s):
+            if let not in seen:
+                dic[let]=ind
+                seen.add(let)
+            elif let in dic:
+                del dic[let]
+        return min(dic.values()) if dic else -1
 
-        # Step 1: Count frequency
-        for ch in s:
-            freq[ch] = freq.get(ch, 0) + 1
-
-        # Step 2: Find first non-repeating character
-        for i in range(len(s)):
-            if freq[s[i]] == 1:
-                return i
-
-        return -1
-
-        
+    

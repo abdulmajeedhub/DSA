@@ -1,93 +1,100 @@
-# DSA-Basics
-# DSA from Scratch with Python
+# Day_10-DSA-Basics
 
-A clean, structured, and practical path to learn **Data Structures and Algorithms** starting from absolute Python basics.
+# LeetCode 167 - Two Sum II - Input Array is Sorted
 
-Built for students and beginners who want to understand concepts deeply instead of just memorizing code.
+You are given a 1-indexed array of integers numbers that is already sorted in non-decreasing order.
 
----
+Find two numbers such that they add up to a specific target number. Let these two numbers be numbers[index1] and numbers[index2] where 1 <= index1 < index2 <= numbers.length.
 
-## Why this repo?
+Return the indices of the two numbers index1 and index2 as an integer array [index1, index2] of length 2.
 
-- Starts from zero (Python basics)
-- Step-by-step progression
-- Clean and readable code with proper comments
-- Every file has a ready-to-use **AI Prompt** so you can learn faster with any AI
-- Focus on understanding + practice
-- Covers the most common interview patterns
+The tests are generated such that there is exactly one solution. You may not use the same element twice.
 
----
+Your solution must use only constant extra space.
 
-## How to use this repository
+ 
 
-1. Start from folder `01-python-basics`
-2. Go through folders **in order**
-3. Read the `README.md` inside every folder first
-4. Open the `.py` file and read the comments carefully
-5. Run the code yourself
-6. Try the practice exercises
-7. Copy the **AI Prompt** at the bottom of the file and paste it to any AI (Grok / ChatGPT / Claude) for deeper explanation
+Example 1:
 
-### How the AI Prompt works
+Input: numbers = [2,7,11,15], target = 9
+Output: [1,2]
+Explanation: The sum of 2 and 7 is 9. Therefore, index1 = 1, index2 = 2. We return [1, 2].
 
-Every code file ends with a section like this:
 
-```text
-# ====================== AI PROMPT ======================
-# Copy the prompt below and paste it to any AI
-# =======================================================
-```
+Example 2:
 
-Just copy that entire prompt and paste it. The AI will explain the concept, complexity, common mistakes, and give you extra practice problems.
+Input: numbers = [2,3,4], target = 6
+Output: [1,3]
+Explanation: The sum of 2 and 4 is 6. Therefore index1 = 1, index2 = 3. We return [1, 3].
 
-This is the fastest way to learn.
 
----
+Example 3:
 
-## Learning Path
+Input: numbers = [-1,0], target = -1
+Output: [1,2]
+Explanation: The sum of -1 and 0 is -1. Therefore index1 = 1, index2 = 2. We return [1, 2].
+ 
 
-| #  | Topic                          | Folder                       | Difficulty |
-|----|--------------------------------|------------------------------|------------|
-| 1  | Python Basics for DSA          | `01-python-basics`           | Beginner   |
-| 2  | Arrays & Lists                 | `02-arrays`                  | Beginner   |
-| 3  | Strings                        | `03-strings`                 | Beginner   |
-| 4  | Linked Lists                   | `04-linked-lists`            | Intermediate |
-| 5  | Stacks & Queues                | `05-stacks-queues`           | Intermediate |
-| 6  | Recursion                      | `06-recursion`               | Intermediate |
-| 7  | Searching                      | `07-searching`               | Intermediate |
-| 8  | Sorting                        | `08-sorting`                 | Intermediate |
-| 9  | Trees                          | `09-trees`                   | Intermediate |
-| 10 | Graphs                         | `10-graphs`                  | Advanced   |
-| 11 | Dynamic Programming (Intro)    | `11-dynamic-programming`     | Advanced   |
+Constraints:
 
----
+2 <= numbers.length <= 3 * 104
 
-## Requirements
+-1000 <= numbers[i] <= 1000
+numbers is sorted in non-decreasing order.
+-1000 <= target <= 1000
+The tests are generated such that there is exactly one solution.
 
-- Python 3.8 or higher
-- Any code editor (VS Code is recommended)
 
-```bash
-git clone https://github.com/sairambn/dsa.git
-cd dsa
-```
 
----
 
-## Learning Tips
+# LeetCode 15 - 3Sum
 
-- Do not rush. Understand one concept fully before moving to the next.
-- Always dry-run the code on paper first.
-- After solving, try to explain the approach in your own words.
-- Use the AI Prompt when you feel stuck — that is exactly why it is there.
-- Revisit older folders after 1–2 weeks. Revision is very important.
 
----
+Given an integer array nums, return all the triplets [nums[i], nums[j], nums[k]] such that i != j, i != k, and j != k, and nums[i] + nums[j] + nums[k] == 0.
 
-## Contributing
+Notice that the solution set must not contain duplicate triplets.
 
-If you find any mistake or want to add more problems, feel free to open an issue or pull request.
+ 
 
----
+Example 1:
 
-Happy Learning :)
+Input: nums = [-1,0,1,2,-1,-4]
+
+Output: [[-1,-1,2],[-1,0,1]]
+
+Explanation: 
+
+nums[0] + nums[1] + nums[2] = (-1) + 0 + 1 = 0.
+
+nums[1] + nums[2] + nums[4] = 0 + 1 + (-1) = 0.
+
+nums[0] + nums[3] + nums[4] = (-1) + 2 + (-1) = 0.
+
+The distinct triplets are [-1,0,1] and [-1,-1,2].
+
+Notice that the order of the output and the order of the triplets does not matter.
+
+
+Example 2:
+
+Input: nums = [0,1,1]
+
+Output: []
+
+Explanation: The only possible triplet does not sum up to 0.
+
+
+Example 3:
+
+Input: nums = [0,0,0]
+
+Output: [[0,0,0]]
+
+Explanation: The only possible triplet sums up to 0.
+ 
+
+Constraints:
+
+3 <= nums.length <= 3000
+
+-105 <= nums[i] <= 105
